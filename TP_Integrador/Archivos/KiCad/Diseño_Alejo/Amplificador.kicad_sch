@@ -5,146 +5,6 @@
 	(uuid "313f82e5-767b-4e00-a0e3-2682a53edf67")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x01_Pin"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x01_Pin"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x01, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x01_Pin_1_1"
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
@@ -2893,12 +2753,6 @@
 		(uuid "34273da7-ec48-4fcb-8788-64a2eb0b7967")
 	)
 	(junction
-		(at 248.92 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "352a1458-13fb-4bfb-9cef-82e7eb405f87")
-	)
-	(junction
 		(at 175.26 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2953,10 +2807,10 @@
 		(uuid "75197d73-f306-4027-b197-4f7cecb56082")
 	)
 	(junction
-		(at 248.92 90.17)
+		(at 50.8 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7b6e4dac-52d5-431f-8359-b524fb69a2c1")
+		(uuid "796ebed3-2c52-4408-81d0-ec1039a9b5b2")
 	)
 	(junction
 		(at 153.67 142.24)
@@ -2999,6 +2853,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f12b05f8-1e0e-40f6-a226-e923f589cfae")
+	)
+	(junction
+		(at 248.92 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb42ae58-83a3-4e3d-88a9-a9f6bd1783fa")
 	)
 	(wire
 		(pts
@@ -3062,17 +2922,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 86.36) (xy 248.92 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08abac50-fa4e-436e-ab72-63f8322e0683")
-	)
-	(wire
-		(pts
-			(xy 120.65 83.82) (xy 119.38 83.82)
+			(xy 120.65 82.55) (xy 119.38 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3162,6 +3012,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 53.34) (xy 59.69 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1917faab-9f81-499b-b8be-a9d7e9a1ae69")
+	)
+	(wire
+		(pts
 			(xy 74.93 100.33) (xy 85.09 100.33)
 		)
 		(stroke
@@ -3192,7 +3052,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 55.88) (xy 43.18 55.88)
+			(xy 46.99 53.34) (xy 50.8 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3292,16 +3152,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 48.26) (xy 49.53 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3da88583-d357-470e-b900-a6e6d47ab58e")
-	)
-	(wire
-		(pts
 			(xy 226.06 63.5) (xy 226.06 66.04)
 		)
 		(stroke
@@ -3372,6 +3222,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 58.42) (xy 50.8 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5243579d-058e-4e5b-913b-e37004f5c5ed")
+	)
+	(wire
+		(pts
 			(xy 161.29 80.01) (xy 161.29 83.82)
 		)
 		(stroke
@@ -3422,7 +3282,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 83.82) (xy 119.38 86.36)
+			(xy 119.38 82.55) (xy 119.38 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3692,7 +3552,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 63.5) (xy 49.53 63.5)
+			(xy 53.34 60.96) (xy 46.99 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3752,17 +3612,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 102.87) (xy 252.73 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91cc63f2-d736-4796-b858-fb7a9900e1c5")
-	)
-	(wire
-		(pts
-			(xy 248.92 99.06) (xy 248.92 102.87)
+			(xy 248.92 99.06) (xy 248.92 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3809,16 +3659,6 @@
 			(type default)
 		)
 		(uuid "a31e8b47-b511-49c2-a419-4381572d15ca")
-	)
-	(wire
-		(pts
-			(xy 248.92 102.87) (xy 248.92 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a43e2fc5-7c55-40f0-bfd1-578a7ff49b72")
 	)
 	(wire
 		(pts
@@ -3869,6 +3709,16 @@
 			(type default)
 		)
 		(uuid "b98ceeba-c062-4c01-8dc0-4c65c0335366")
+	)
+	(wire
+		(pts
+			(xy 46.99 50.8) (xy 53.34 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc65037e-fd2f-48fe-aec1-48370e5d85a2")
 	)
 	(wire
 		(pts
@@ -3972,7 +3822,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 55.88) (xy 43.18 57.15)
+			(xy 59.69 53.34) (xy 59.69 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4079,6 +3929,16 @@
 			(type default)
 		)
 		(uuid "ea7b3cfb-2467-4461-b1fc-732d1e458da5")
+	)
+	(wire
+		(pts
+			(xy 50.8 53.34) (xy 50.8 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecdaf25a-6a64-40e4-84b4-3e53a54fd1fe")
 	)
 	(wire
 		(pts
@@ -4251,12 +4111,12 @@
 		(uuid "48f373c1-58e1-43cd-87c4-1af3c119c800")
 	)
 	(label "Vee"
-		(at 43.18 63.5 0)
+		(at 53.34 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "512c812f-c1b0-47de-89b9-5842b59222b4")
 	)
@@ -4291,12 +4151,12 @@
 		(uuid "90714f2e-a366-429e-bf23-c7c5ce959961")
 	)
 	(label "Vcc"
-		(at 43.18 48.26 0)
+		(at 53.34 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a07e6811-412d-496f-9d67-2a50be6d81f1")
 	)
@@ -4455,83 +4315,6 @@
 			(project "Amplificador"
 				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
 					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 54.61 48.26 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ddf8f86-09a2-436f-84b4-3586807de656")
-		(property "Reference" "J4"
-			(at 53.975 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Vcc"
-			(at 53.975 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 54.61 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 54.61 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0c016a79-6abe-4995-a79a-950fb3b762a7")
-		)
-		(instances
-			(project "Amplificador"
-				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -4836,83 +4619,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 54.61 63.5 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1c7bd663-b468-4ff4-8508-e130892928ed")
-		(property "Reference" "J6"
-			(at 53.975 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Vee"
-			(at 53.975 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 54.61 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 54.61 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de6beaf4-3b7a-4b62-9c5a-6d00792174f6")
-		)
-		(instances
-			(project "Amplificador"
-				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 60.96 101.6 0)
 		(unit 1)
@@ -5106,7 +4812,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 43.18 57.15 0)
+		(at 59.69 54.61 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5116,7 +4823,7 @@
 		(dnp no)
 		(uuid "286e90a3-e84e-4ea7-ac09-82eeb10555b7")
 		(property "Reference" "#PWR07"
-			(at 43.18 63.5 0)
+			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5127,7 +4834,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.466 57.15 0)
+			(at 57.404 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5137,7 +4844,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 57.15 0)
+			(at 59.69 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5148,7 +4855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 57.15 0)
+			(at 59.69 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5159,7 +4866,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 57.15 0)
+			(at 59.69 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5447,7 +5154,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 86.36 0)
+		(at 119.38 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5458,7 +5165,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e2df194-1bd4-412d-8390-e2e3d3555537")
 		(property "Reference" "#PWR06"
-			(at 119.38 92.71 0)
+			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5469,7 +5176,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 91.44 0)
+			(at 119.38 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5479,7 +5186,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 86.36 0)
+			(at 119.38 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5490,7 +5197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 86.36 0)
+			(at 119.38 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5501,7 +5208,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 86.36 0)
+			(at 119.38 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5518,85 +5225,6 @@
 			(project "Amplificador"
 				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 248.92 81.28 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4160ec66-ebd0-4dda-8101-05ef5213549b")
-		(property "Reference" "J7"
-			(at 250.19 80.6449 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Vout"
-			(at 250.19 83.1849 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 248.92 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 248.92 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "873827a8-d1c1-4cd9-a824-636c32308542")
-		)
-		(instances
-			(project "Amplificador"
-				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
-					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -6282,83 +5910,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 257.81 102.87 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "64d09790-cdd8-4041-ac85-ed12ab03881d")
-		(property "Reference" "J8"
-			(at 257.175 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 257.175 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 257.81 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 257.81 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c1f3241-b043-42fb-98f8-f539e9899143")
-		)
-		(instances
-			(project "Amplificador"
-				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 226.06 69.85 0)
 		(unit 1)
@@ -6441,9 +5992,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 125.73 83.82 0)
-		(mirror y)
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 41.91 53.34 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6451,29 +6002,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "724f848d-9b9d-4742-b164-a009d3d2533e")
-		(property "Reference" "J2"
-			(at 125.095 88.9 0)
+		(uuid "6dac1958-05f6-4a09-bd0a-3837977b0319")
+		(property "Reference" "J4"
+			(at 40.64 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "GND"
-			(at 125.095 86.36 0)
+		(property "Value" "Fuente+"
+			(at 40.64 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 125.73 83.82 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 41.91 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6484,7 +6037,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 83.82 0)
+			(at 41.91 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6494,8 +6047,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 125.73 83.82 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 41.91 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6506,12 +6059,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f01008d-11fe-46db-92b4-ffd7d48a3442")
+			(uuid "b812ba75-e83a-4536-a81b-8aa6b91392a3")
+		)
+		(pin "2"
+			(uuid "969d3b88-8a7b-4d27-bd47-51809294f20a")
 		)
 		(instances
 			(project "Amplificador"
 				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
-					(reference "J2")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -6590,83 +6146,6 @@
 			(project "Amplificador"
 				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 54.61 55.88 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7d7394ed-8744-4f9f-942e-55a5703fef35")
-		(property "Reference" "J5"
-			(at 53.975 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 53.975 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 54.61 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 54.61 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e53db770-61ca-4574-8d85-90d214f4bab3")
-		)
-		(instances
-			(project "Amplificador"
-				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -7572,8 +7051,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 254 96.52 0)
-		(mirror y)
+		(at 254 99.06 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7581,10 +7059,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bccab1e2-1023-45e5-8de2-3cca59851972")
 		(property "Reference" "J3"
-			(at 255.27 96.5199 0)
+			(at 255.27 99.0601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7595,7 +7072,7 @@
 			)
 		)
 		(property "Value" "Salida"
-			(at 255.27 99.0599 0)
+			(at 255.27 96.5201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7606,7 +7083,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 254 96.52 0)
+			(at 254 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7617,7 +7094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 96.52 0)
+			(at 254 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7628,7 +7105,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 254 96.52 0)
+			(at 254 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8254,6 +7731,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 125.73 80.01 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eac6dfa3-b87b-451a-b9a6-3b9bf1e82fd3")
+		(property "Reference" "J5"
+			(at 127 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Señal"
+			(at 127 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 125.73 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 125.73 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bcd9e89-608f-40a6-9cd9-7ddcc8bd8e1f")
+		)
+		(pin "2"
+			(uuid "60d503dd-277e-4287-959f-75a72a0eac72")
+		)
+		(instances
+			(project "Amplificador"
+				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 147.32 125.73 90)
 		(unit 1)
@@ -8750,8 +8310,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 125.73 80.01 180)
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 41.91 60.96 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8759,30 +8320,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb276c64-5eb1-4ce0-9d33-d7a692a80115")
-		(property "Reference" "J1"
-			(at 125.095 74.93 0)
+		(uuid "fae683dd-0efb-4908-8486-4d2c6732e294")
+		(property "Reference" "J6"
+			(at 40.64 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "Vin"
-			(at 125.095 77.47 0)
+		(property "Value" "Fuente-"
+			(at 40.64 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 125.73 80.01 0)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 41.91 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8793,7 +8355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 80.01 0)
+			(at 41.91 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8803,8 +8365,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 125.73 80.01 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 41.91 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8815,12 +8377,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "8a9a20ca-748d-4830-9411-559452f01140")
+			(uuid "94719455-273f-48fe-bfa2-f637f2181302")
+		)
+		(pin "2"
+			(uuid "d26b05ef-bdb5-425b-a79c-e5af668c0082")
 		)
 		(instances
 			(project "Amplificador"
 				(path "/313f82e5-767b-4e00-a0e3-2682a53edf67"
-					(reference "J1")
+					(reference "J6")
 					(unit 1)
 				)
 			)
