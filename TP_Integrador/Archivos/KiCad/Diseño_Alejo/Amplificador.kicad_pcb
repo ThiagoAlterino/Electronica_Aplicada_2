@@ -51,7 +51,7 @@
 		(capping no)
 		(filling no)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(layerselection 0x00000000_00000000_55555555_55555554)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -80,11 +80,11 @@
 			(sketchdnponfab yes)
 			(crossoutdnponfab yes)
 			(subtractmaskfromsilk no)
-			(outputformat 1)
+			(outputformat 5)
 			(mirror no)
 			(drillshape 1)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "./")
 		)
 	)
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
@@ -11107,6 +11107,14 @@
 		(uuid "dd38fcd6-4330-4af8-a9a8-3a45bcc4ee92")
 	)
 	(segment
+		(start 142.5 92.08)
+		(end 146.96 92.08)
+		(width 1)
+		(layer "B.Cu")
+		(net "Net-(Q8-E)")
+		(uuid "313dc688-fcf6-4643-a04f-f417db672abc")
+	)
+	(segment
 		(start 144.45 98.08)
 		(end 140 98.08)
 		(width 1.5)
@@ -11257,14 +11265,6 @@
 		(layer "B.Cu")
 		(net "/Vee")
 		(uuid "eb20d957-37fa-4ca9-a6b9-253c7d50be51")
-	)
-	(segment
-		(start 142.5 92.08)
-		(end 146.96 92.08)
-		(width 1)
-		(layer "B.Cu")
-		(net "Net-(Q8-E)")
-		(uuid "313dc688-fcf6-4643-a04f-f417db672abc")
 	)
 	(segment
 		(start 139.77 103.81)

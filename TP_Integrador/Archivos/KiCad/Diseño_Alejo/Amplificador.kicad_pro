@@ -540,7 +540,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "./",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -694,7 +694,7 @@
         "uuid": "313f82e5-767b-4e00-a0e3-2682a53edf67"
       }
     ],
-    "used_designators": "Q1-10,R1-20,#PWR1-7,C1-5,D1-2,RV1,J1-11",
+    "used_designators": "J1-11,RV1,D1-2,C1-5,#PWR1-7,R1-20,Q1-10",
     "variants": []
   },
   "sheets": [
